@@ -1,4 +1,5 @@
-#swap Variable
+#Take 2 numbers as input from the user.Write a program to swap the numbers without using any special python syntax.
+#Without using special python syntax
 a = 4
 b = 5
 print("Before swapping : ")
@@ -10,7 +11,7 @@ b = tem_var
 print("After swapping : ")
 print("a : ",a)
 print("b : ",b)
-
+#Using python syntax
 # a = 10
 # b = 20
 # a, b = b, a
