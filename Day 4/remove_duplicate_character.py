@@ -1,4 +1,4 @@
-#String se duplicate characters remove karo order preserve karte hue
+#Write a program that can remove all the duplicate characters from a string. User will provide the input.
 string = input("Enter a string : ")
 result = ""
 for ch in string:
