@@ -10,3 +10,7 @@
 # my name is laxmi
 # Output:
 # laxmi is name my
+text = input("Enter string : ")
+word = text.split()
+reverse = word[::-1]
+print(" ".join(reverse))
