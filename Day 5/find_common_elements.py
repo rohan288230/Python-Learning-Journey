@@ -1,9 +1,14 @@
-#Ek list ke common elements doosri list ke saath find karo
-L1 = [19,23,46,56,34,86,25]
-L2 = [23,37,45,77,34,65,19]
-common_list = []
-for i in L1:
-    for j in L2:
+#  Find list of common unique items from two list. and show in increasing order
+# Input:
+# num1 = [23,45,67,78,89,34]
+# num2 = [34,89,55,56,39,67]
+# Output:
+# [34, 67, 89]
+num1 = [23,45,67,78,89,34]
+num2 = [34,89,55,56,39,67]
+result = []
+for i in num1:
+    for j in num2:
         if i == j:
-            common_list.append(i)
-print(f"The common list : {common_list}")
+            result.append(i)
+print(result)
